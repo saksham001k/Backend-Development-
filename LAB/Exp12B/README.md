@@ -1,5 +1,7 @@
 # Experiment 12B: Sessions and Cookies using Node.js
 
+[Download report as PDF](../../reports/Exp12B.pdf)
+
 ## Objective
 
 To understand and implement session and cookie management using Node.js and Express.js.

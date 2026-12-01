@@ -1,5 +1,7 @@
 # Experiment 5: JavaScript Arrays, Objects and Functions
 
+[Download report as PDF](../../reports/Exp5.pdf)
+
 **Name:** Saksham Katiyar  
 **SAP ID:** 590015169  
 **Date:** 29 September 2026

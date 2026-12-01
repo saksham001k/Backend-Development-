@@ -1,5 +1,7 @@
 # Experiment 1: Create a Web Page with HTML5 Elements
 
+[Download report as PDF](../../reports/Exp1.pdf)
+
 ## Course Outcome
 
 **CO2:** Create and build web pages and applications.

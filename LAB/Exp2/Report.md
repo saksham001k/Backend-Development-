@@ -1,5 +1,7 @@
 # Experiment 2: Types of Cascading Style Sheets
 
+[Download report as PDF](../../reports/Exp2.pdf)
+
 ## Objective
 
 To implement inline, internal and external CSS and practise selectors, Flexbox, Grid, transitions and animations.

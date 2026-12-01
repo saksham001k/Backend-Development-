@@ -1,5 +1,7 @@
 # Experiment 7 & 8: ES6, DOM Manipulation and Event Handling
 
+[Download report as PDF](../../reports/Exp7_8.pdf)
+
 **Name:** Saksham Katiyar  
 **SAP ID:** 590015169  
 **Date:** 27 October 2026

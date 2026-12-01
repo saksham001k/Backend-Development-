@@ -1,5 +1,7 @@
 # Experiment 4: Responsive Web Pages with Bootstrap and Tailwind CSS
 
+[Download report as PDF](../../reports/Exp4.pdf)
+
 ## Objective
 
 To create responsive webpages using Bootstrap components and Tailwind CSS utility classes.

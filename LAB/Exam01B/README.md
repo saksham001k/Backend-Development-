@@ -1,5 +1,7 @@
 # Exam01B — Eisenhower Todo
 
+[Download report as PDF](../../reports/Exam01B.pdf)
+
 **Name:** Saksham Katiyar  
 **SAP ID:** 590015169
 

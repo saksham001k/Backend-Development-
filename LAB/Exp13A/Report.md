@@ -1,5 +1,7 @@
 # Experiment 13A: Express and Mongoose User Management
 
+[Download report as PDF](../../reports/Exp13A.pdf)
+
 ## Objective
 
 To understand MongoDB, Mongoose and Express by creating a simple user registration and login system.

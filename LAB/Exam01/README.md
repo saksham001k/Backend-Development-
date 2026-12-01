@@ -1,5 +1,7 @@
 # Exam 01 — My Notes
 
+[Download report as PDF](../../reports/Exam01.pdf)
+
 **Name:** Saksham Katiyar  
 **SAP ID:** 590015169
 

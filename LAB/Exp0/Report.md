@@ -1,5 +1,7 @@
 # Experiment 0: Git Basics
 
+[Download report as PDF](../../reports/Exp0.pdf)
+
 ## Objective
 
 To understand the basic Git workflow used to track and manage source code.

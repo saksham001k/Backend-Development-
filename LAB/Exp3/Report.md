@@ -1,5 +1,7 @@
 # Experiment 3: Responsive Web Page with HTML and CSS
 
+[Download report as PDF](../../reports/Exp3.pdf)
+
 ## Objective
 
 To create a webpage that adjusts properly on desktop, tablet and mobile screens.

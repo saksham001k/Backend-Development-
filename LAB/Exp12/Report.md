@@ -1,5 +1,7 @@
 # Experiment 12: Node.js, Express.js, and EJS Templating
 
+[Download report as PDF](../../reports/Exp12.pdf)
+
 ## Objective
 
 To understand and implement server-side JavaScript using Node.js, build RESTful APIs with Express.js, handle HTTP requests and responses, work with URL parameters and POST data, implement EJS templating, and use Nodemon for automatic server restart during development.
