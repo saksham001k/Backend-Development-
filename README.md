@@ -28,6 +28,7 @@ Local practice confirmed MongoDB connectivity and persistence. The uploaded code
 |---|---|---|
 | [Assignment 1](./Assignment/Assignment1/) | Notes App using HTML, CSS, JavaScript and localStorage | ✅ Completed |
 | [Assignment 2](./Assignment/Assignment2.md) | PostgreSQL JSONB and equivalent MongoDB queries | ✅ Written; local database timings to record |
+| [Assignment 3](./Assignment/Assignment3/AWS-vs-Cloud-Run-Functions.pdf) | AWS vs Cloud Run Functions presentation | ✅ Completed |
 
 ## Theory — Unit 1
 
@@ -123,7 +124,8 @@ FastAPI addition, subtraction and multiplication routes, three Requests checks a
 Backend-Development-/
 ├── Assignment/
 │   ├── Assignment1/  (Notes App)
-│   └── Assignment2.md
+│   ├── Assignment2.md
+│   └── Assignment3/  (AWS vs Cloud Run Functions PDF)
 ├── Todo/
 ├── LAB/
 │   ├── Exam01/
@@ -165,7 +167,7 @@ Backend-Development-/
 
 ## Progress
 
-Laboratory submissions through Experiment 13A and the combined Experiment 15, all six Unit 1 theory tasks, Unit 2 Lectures 13 through 16, Unit 3 Lectures 25 through 28, and the two assignments are maintained in this repository. Assignment 2 includes commands for a local PostgreSQL and MongoDB run; its EXPLAIN ANALYZE timings are pending that run.
+Laboratory submissions through Experiment 13A and the combined Experiment 15, all six Unit 1 theory tasks, Unit 2 Lectures 13 through 16, Unit 3 Lectures 25 through 28, and the three assignments are maintained in this repository. Assignment 2 includes commands for a local PostgreSQL and MongoDB run; its EXPLAIN ANALYZE timings are pending that run.
 
 Unit 2 L17–L24 and Unit 3 L29 onward remain pending. There are 15 theory exercises across Units 1–3 and three Unit 4 entries: the separate Docker hands-on reference, L44–L45 API testing and Docker Compose vs Docker Run. This is not continuous completion of every lecture or all of Unit 4.
 
